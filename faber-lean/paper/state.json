@@ -2,101 +2,59 @@
   "last_action": "REBALANCED",
   "last_fills": [
     {
-      "filled_at": "2026-11-02T20:47:27.169605+00:00",
-      "filled_avg_price": "67.57",
-      "filled_qty": "26",
-      "qty": 26,
+      "filled_at": "",
+      "filled_avg_price": "",
+      "filled_qty": "0",
+      "qty": 630,
       "side": "sell",
-      "status": "filled",
-      "symbol": "XLE"
+      "status": "new",
+      "symbol": "XLB"
     },
     {
-      "filled_at": "2026-11-02T20:47:28.828635+00:00",
-      "filled_avg_price": "174.639761",
-      "filled_qty": "167",
-      "qty": 167,
+      "filled_at": "",
+      "filled_avg_price": "",
+      "filled_qty": "0",
+      "qty": 6,
       "side": "sell",
-      "status": "filled",
-      "symbol": "XLK"
-    },
-    {
-      "filled_at": "2026-11-02T20:47:29.102695+00:00",
-      "filled_avg_price": "185.091176",
-      "filled_qty": "17",
-      "qty": 17,
-      "side": "sell",
-      "status": "filled",
+      "status": "new",
       "symbol": "XLV"
     },
     {
-      "filled_at": "2026-11-02T20:47:27.126403+00:00",
-      "filled_avg_price": "53.69",
-      "filled_qty": "630",
-      "qty": 630,
+      "filled_at": "",
+      "filled_avg_price": "",
+      "filled_qty": "0",
+      "qty": 21,
       "side": "buy",
-      "status": "filled",
-      "symbol": "XLB"
+      "status": "new",
+      "symbol": "XLE"
+    },
+    {
+      "filled_at": "",
+      "filled_avg_price": "",
+      "filled_qty": "0",
+      "qty": 355,
+      "side": "buy",
+      "status": "new",
+      "symbol": "XLP"
     }
   ],
   "last_rebalance_date": "2026-12-01",
   "last_rebalance_signal_month": "2026-11",
-  "last_run_utc": "2026-12-01T05:35:34Z",
+  "last_run_utc": "2026-12-01T20:47:26Z",
   "last_share_targets": {
     "XLB": 0,
-    "XLE": 526,
-    "XLP": 355,
-    "XLV": 178
+    "XLE": 517,
+    "XLP": 359,
+    "XLV": 180
   },
   "last_target_weights": {
     "XLE": 0.3333333333333333,
     "XLP": 0.3333333333333333,
     "XLV": 0.3333333333333333
   },
-  "submitted_orders": [
-    {
-      "client_order_id": "faber-2026-12-01-XLB-sell",
-      "have": 630,
-      "order_id": "7e4760cb-eba3-442c-9021-0cd7dbcbb292",
-      "qty": 630,
-      "side": "sell",
-      "status": "accepted",
-      "symbol": "XLB",
-      "tif": "cls",
-      "want": 0
-    },
-    {
-      "client_order_id": "faber-2026-12-01-XLV-sell",
-      "have": 184,
-      "order_id": "62775a20-f9f1-4884-b640-9590047212c0",
-      "qty": 6,
-      "side": "sell",
-      "status": "accepted",
-      "symbol": "XLV",
-      "tif": "cls",
-      "want": 178
-    },
-    {
-      "client_order_id": "faber-2026-12-01-XLE-buy",
-      "have": 505,
-      "order_id": "e4606893-07e2-4302-bae8-26a31b49a002",
-      "qty": 21,
-      "side": "buy",
-      "status": "accepted",
-      "symbol": "XLE",
-      "tif": "cls",
-      "want": 526
-    },
-    {
-      "client_order_id": "faber-2026-12-01-XLP-buy",
-      "have": 0,
-      "order_id": "5088003a-41eb-4c4a-8ba6-fac11f750278",
-      "qty": 355,
-      "side": "buy",
-      "status": "accepted",
-      "symbol": "XLP",
-      "tif": "cls",
-      "want": 355
-    }
-  ],
+  "repair_attempts": {
+    "2026-11": 1
+  },
+  "submitted_orders": [],
   "version": 1
 }
