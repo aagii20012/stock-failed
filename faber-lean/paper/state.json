@@ -38,14 +38,14 @@
       "symbol": "XLP"
     }
   ],
-  "last_rebalance_date": "2026-12-01",
+  "last_rebalance_date": "2026-12-02",
   "last_rebalance_signal_month": "2026-11",
-  "last_run_utc": "2026-12-01T20:47:26Z",
+  "last_run_utc": "2026-12-02T12:58:10Z",
   "last_share_targets": {
     "XLB": 0,
-    "XLE": 517,
-    "XLP": 359,
-    "XLV": 180
+    "XLE": 521,
+    "XLP": 352,
+    "XLV": 182
   },
   "last_target_weights": {
     "XLE": 0.3333333333333333,
@@ -53,8 +53,53 @@
     "XLV": 0.3333333333333333
   },
   "repair_attempts": {
-    "2026-11": 1
+    "2026-11": 2
   },
-  "submitted_orders": [],
+  "submitted_orders": [
+    {
+      "client_order_id": "faber-2026-12-02-XLB-sell",
+      "have": 422,
+      "order_id": "b9b12ab9-b1d9-4bf0-a9e6-a919c19f7a9e",
+      "qty": 422,
+      "side": "sell",
+      "status": "pending_new",
+      "symbol": "XLB",
+      "tif": "cls",
+      "want": 0
+    },
+    {
+      "client_order_id": "faber-2026-12-02-XLV-sell",
+      "have": 184,
+      "order_id": "559d9c8c-67a3-4791-8587-62ffc92ea9c9",
+      "qty": 2,
+      "side": "sell",
+      "status": "pending_new",
+      "symbol": "XLV",
+      "tif": "cls",
+      "want": 182
+    },
+    {
+      "client_order_id": "faber-2026-12-02-XLE-buy",
+      "have": 505,
+      "order_id": "b85b1a13-2b1c-471c-8ef6-f9ffc1acd3b8",
+      "qty": 16,
+      "side": "buy",
+      "status": "pending_new",
+      "symbol": "XLE",
+      "tif": "cls",
+      "want": 521
+    },
+    {
+      "client_order_id": "faber-2026-12-02-XLP-buy",
+      "have": 0,
+      "order_id": "a4c43eba-0b19-4175-a8db-ab6ecc188f78",
+      "qty": 352,
+      "side": "buy",
+      "status": "pending_new",
+      "symbol": "XLP",
+      "tif": "cls",
+      "want": 352
+    }
+  ],
   "version": 1
 }
